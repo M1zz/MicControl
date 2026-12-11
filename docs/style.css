@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; --accent: #2f6bff; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; color: CanvasText; background: Canvas; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+header { display: flex; align-items: center; gap: 16px; }
+header img { width: 72px; height: 72px; }
+header h1 { margin: 0; font-size: 32px; }
+header p { margin: 0; opacity: .7; }
+nav.lang { text-align: right; font-size: 14px; }
+nav.lang a { margin-left: 12px; }
+nav.pages { margin: 24px 0; display: flex; gap: 16px; flex-wrap: wrap; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h2 { margin-top: 36px; font-size: 21px; }
+ul { padding-left: 20px; }
+footer { margin-top: 48px; font-size: 14px; opacity: .6; }
