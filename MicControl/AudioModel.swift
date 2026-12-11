@@ -214,7 +214,9 @@ final class AudioModel: ObservableObject {
         guard let stream = HAL.array(device, kAudioDevicePropertyStreams, HAL.input, as: AudioStreamID.self).first,
               let f = HAL.get(stream, kAudioStreamPropertyPhysicalFormat, as: AudioStreamBasicDescription.self)
         else { return "" }
-        let channels = f.mChannelsPerFrame == 1 ? "Mono" : f.mChannelsPerFrame == 2 ? "Stereo" : "\(f.mChannelsPerFrame) ch"
+        let channels = f.mChannelsPerFrame == 1 ? String(localized: "Mono")
+            : f.mChannelsPerFrame == 2 ? String(localized: "Stereo")
+            : String(localized: "\(Int(f.mChannelsPerFrame)) channels")
         return "\(f.mBitsPerChannel)-bit · \(channels)"
     }
 

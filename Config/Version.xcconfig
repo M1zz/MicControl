@@ -1,0 +1,7 @@
+// Version.xcconfig — MicDial
+//
+// 버전과 빌드 번호의 단일 소스. DeployBar 가 배포할 때 이 파일을 고친다 (→ deploy.env 의 VERSION_XCCONFIG).
+// 타겟 설정에 같은 키를 다시 넣지 말 것 — 타겟 설정이 xcconfig 를 이긴다.
+
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1

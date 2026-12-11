@@ -1,4 +1,4 @@
-// MicControlApp.swift
+// MicControlApp.swift — MicDial
 // Menu bar app: hardware gain, mute, direct monitoring and headphone volume for USB mics.
 
 import SwiftUI

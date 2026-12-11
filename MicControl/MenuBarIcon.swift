@@ -48,7 +48,7 @@ enum MenuBarIcon {
             return true
         }
         image.isTemplate = true
-        image.accessibilityDescription = muted ? "Mic Control (muted)" : "Mic Control"
+        image.accessibilityDescription = muted ? String(localized: "MicDial, mic muted") : "MicDial"
         return image
     }
 }

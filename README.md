@@ -1,4 +1,4 @@
-# Mic Control
+# MicDial
 
 A small macOS menu bar app for USB microphones such as the Blue Yeti.
 It changes the controls the mic itself has, through Core Audio. No driver needed.

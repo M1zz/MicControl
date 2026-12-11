@@ -1,0 +1,20 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "MicDial" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "MicDial" } }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Shows live input levels for your microphone." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마이크에 들어오는 소리 크기를 실시간으로 보여 줍니다." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -118,15 +118,15 @@ struct ContentView: View {
         .labelsHidden()
     }
 
-    private func info(_ title: String, _ value: String) -> some View {
+    private func info(_ title: LocalizedStringKey, _ value: String) -> some View {
         HStack {
             Text(title)
             Spacer()
-            Text(value).foregroundStyle(.secondary).monospacedDigit()
+            Text(verbatim: value).foregroundStyle(.secondary).monospacedDigit()
         }
     }
 
-    private func defaultRow(_ title: String, isDefault: Bool, action: @escaping () -> Void) -> some View {
+    private func defaultRow(_ title: LocalizedStringKey, isDefault: Bool, action: @escaping () -> Void) -> some View {
         HStack {
             Text(title)
             Spacer()
@@ -146,11 +146,11 @@ struct ContentView: View {
 // MARK: - Building blocks
 
 private struct Panel<Content: View>: View {
-    let title: String
+    let title: LocalizedStringKey
     let icon: String
     @ViewBuilder let content: Content
 
-    init(_ title: String, icon: String, @ViewBuilder content: () -> Content) {
+    init(_ title: LocalizedStringKey, icon: String, @ViewBuilder content: () -> Content) {
         self.title = title
         self.icon = icon
         self.content = content()
@@ -168,13 +168,13 @@ private struct Panel<Content: View>: View {
 }
 
 private struct Note: View {
-    let text: String
-    init(_ text: String) { self.text = text }
+    let text: LocalizedStringKey
+    init(_ text: LocalizedStringKey) { self.text = text }
     var body: some View { Text(text).font(.caption).foregroundStyle(.secondary) }
 }
 
 private struct FaderRow: View {
-    let title: String
+    let title: LocalizedStringKey
     let fader: Fader
     let linked: Bool
     let editing: (Bool) -> Void
@@ -182,18 +182,18 @@ private struct FaderRow: View {
 
     var body: some View {
         if linked || !fader.isStereo {
-            row(title, index: 0, channel: nil)
+            row(Text(title), index: 0, channel: nil)
         } else {
             ForEach(fader.elements.indices, id: \.self) { i in
-                row("\(title) \(fader.channelName(i))", index: i, channel: i)
+                row(Text(title) + Text(verbatim: " \(fader.channelName(i))"), index: i, channel: i)
             }
         }
     }
 
-    private func row(_ label: String, index: Int, channel: Int?) -> some View {
+    private func row(_ label: Text, index: Int, channel: Int?) -> some View {
         VStack(spacing: 2) {
             HStack {
-                Text(label)
+                label
                 Spacer()
                 Text(fader.format(fader.values[index])).monospacedDigit().foregroundStyle(.secondary)
             }
