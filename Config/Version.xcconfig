@@ -4,4 +4,4 @@
 // 타겟 설정에 같은 키를 다시 넣지 말 것 — 타겟 설정이 xcconfig 를 이긴다.
 
 MARKETING_VERSION = 2026.50.1
-CURRENT_PROJECT_VERSION = 1
+CURRENT_PROJECT_VERSION = 2
