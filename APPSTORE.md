@@ -117,6 +117,20 @@ https://m1zz.github.io/MicControl/en/privacy.html
 
 https://m1zz.github.io/MicControl/en/
 
+## 연령 등급
+
+<!-- 사용자 신고 (2026-12-12): 내용 문항 전부 해당 없음. -->
+해당 없음
+
+## 카테고리
+
+유틸리티
+
+## 콘텐츠 권한
+
+<!-- 아이콘·그림·문구는 모두 직접 만들었고, 글꼴은 시스템 글꼴만 쓴다. 남의 음원·글꼴·그림 없음. -->
+없음
+
 ## 심사 메모
 
 MicDial is a menu bar app (no Dock icon). Click its icon in the menu bar, a microphone inside a ring, to open the panel.
