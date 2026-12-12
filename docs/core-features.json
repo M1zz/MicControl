@@ -2,26 +2,41 @@
   "features": [
     {
       "id": "mic-gain",
+      "test": "MicControlTests/MicGainTests",
       "title": "마이크 게인 조절",
-      "steps": ["Yeti 같은 USB 마이크를 꽂고 메뉴 막대의 MicDial 을 연다", "마이크에서 그 장치를 고르고 게인 막대를 움직인다"],
+      "steps": [
+        "Yeti 같은 USB 마이크를 꽂고 메뉴 막대의 MicDial 을 연다",
+        "마이크에서 그 장치를 고르고 게인 막대를 움직인다"
+      ],
       "expect": "dB 숫자가 바뀌고, 시스템 설정 ▸ 사운드 ▸ 입력의 그 마이크 입력 레벨도 같이 바뀐다"
     },
     {
       "id": "level-meter",
+      "test": "MicControlTests/LevelMeterTests",
       "title": "실시간 레벨 미터",
-      "steps": ["패널을 열고 마이크에 말한다", "패널을 닫는다"],
+      "steps": [
+        "패널을 열고 마이크에 말한다",
+        "패널을 닫는다"
+      ],
       "expect": "말할 때 막대가 움직이고, 패널을 닫으면 메뉴 막대의 주황색 마이크 표시가 꺼진다"
     },
     {
       "id": "direct-monitor",
+      "test": "MicControlTests/DirectMonitorTests",
       "title": "직접 모니터 켜고 끄기",
-      "steps": ["마이크의 헤드폰 단자에 헤드폰을 꽂는다", "'헤드폰으로 내 목소리 듣기' 를 켜고 끄고, 크기를 움직인다"],
+      "steps": [
+        "마이크의 헤드폰 단자에 헤드폰을 꽂는다",
+        "'헤드폰으로 내 목소리 듣기' 를 켜고 끄고, 크기를 움직인다"
+      ],
       "expect": "켜면 내 목소리가 지연 없이 들리고, 끄면 안 들리며, 크기가 따라 바뀐다"
     },
     {
       "id": "mute",
+      "test": "MicControlTests/MuteTests",
       "title": "마이크 음소거",
-      "steps": ["음소거를 켠다"],
+      "steps": [
+        "음소거를 켠다"
+      ],
       "expect": "레벨 미터가 멈추고 메뉴 막대 아이콘에 사선이 생긴다. 끄면 돌아온다"
     }
   ]
