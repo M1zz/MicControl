@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		A10000000000000000000001 /* MicControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* MicControlApp.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		A10000000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* Assets.xcassets */; };
 		A10000000000000000000003 /* HAL.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* HAL.swift */; };
 		A10000000000000000000004 /* AudioModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* AudioModel.swift */; };
@@ -34,6 +35,7 @@
 		A10000000000000000000011 /* MicControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicControlApp.swift; sourceTree = "<group>"; };
 		A10000000000000000000012 /* MicControl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MicControl.entitlements; sourceTree = "<group>"; };
 		A10000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A10000000000000000000014 /* HAL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HAL.swift; sourceTree = "<group>"; };
 		A10000000000000000000015 /* AudioModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioModel.swift; sourceTree = "<group>"; };
 		A10000000000000000000016 /* LevelMeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelMeter.swift; sourceTree = "<group>"; };
@@ -85,6 +87,7 @@
 				A10000000000000000000017 /* ContentView.swift */,
 				A10000000000000000000012 /* MicControl.entitlements */,
 				A10000000000000000000013 /* Assets.xcassets */,
+				A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */,
 				A1000000000000000000001A /* InfoPlist.xcstrings */,
 				A10000000000000000000019 /* Localizable.xcstrings */,
 			);
@@ -190,6 +193,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A10000000000000000000002 /* Assets.xcassets in Resources */,
+				A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */,
 				A10000000000000000000009 /* InfoPlist.xcstrings in Resources */,
 				A10000000000000000000008 /* Localizable.xcstrings in Resources */,
 			);
