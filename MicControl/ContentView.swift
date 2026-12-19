@@ -15,6 +15,7 @@ struct ContentView: View {
             headphones
             advanced
             HStack {
+                TipMenu().fixedSize()
                 Spacer()
                 Button("Quit") { NSApplication.shared.terminate(nil) }
             }

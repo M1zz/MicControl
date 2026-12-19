@@ -11,6 +11,7 @@ struct MicControlApp: App {
     var body: some Scene {
         MenuBarExtra {
             ContentView(meter: meter).environmentObject(model)
+                .task { await TipJar.shared.start() }
         } label: {
             Image(nsImage: model.micMuted == true ? MenuBarIcon.muted : MenuBarIcon.normal)
         }

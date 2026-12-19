@@ -280,6 +280,28 @@
           }
         }
       }
+    },
+    "Tip the developer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 응원하기"
+          }
+        }
+      }
+    },
+    "Thank you": {
+      "extractionState": "manual",
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "응원 고맙습니다"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

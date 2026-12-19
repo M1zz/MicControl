@@ -14,6 +14,7 @@
 		A10000000000000000000004 /* AudioModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* AudioModel.swift */; };
 		A10000000000000000000005 /* LevelMeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016 /* LevelMeter.swift */; };
 		A10000000000000000000006 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* ContentView.swift */; };
+		7190000000000000000000A2 /* TipMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7190000000000000000000A1 /* TipMenu.swift */; };
 		A10000000000000000000007 /* MenuBarIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* MenuBarIcon.swift */; };
 		A10000000000000000000008 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* Localizable.xcstrings */; };
 		A10000000000000000000009 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001A /* InfoPlist.xcstrings */; };
@@ -41,6 +42,7 @@
 		A10000000000000000000016 /* LevelMeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelMeter.swift; sourceTree = "<group>"; };
 		A10000000000000000000017 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A10000000000000000000018 /* MenuBarIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIcon.swift; sourceTree = "<group>"; };
+		7190000000000000000000A1 /* TipMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipMenu.swift; sourceTree = "<group>"; };
 		A10000000000000000000019 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		A1000000000000000000001A /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		A1000000000000000000001B /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Version.xcconfig; sourceTree = "<group>"; };
@@ -81,6 +83,7 @@
 			children = (
 				A10000000000000000000011 /* MicControlApp.swift */,
 				A10000000000000000000018 /* MenuBarIcon.swift */,
+				7190000000000000000000A1 /* TipMenu.swift */,
 				A10000000000000000000014 /* HAL.swift */,
 				A10000000000000000000015 /* AudioModel.swift */,
 				A10000000000000000000016 /* LevelMeter.swift */,
@@ -208,6 +211,7 @@
 			files = (
 				A10000000000000000000001 /* MicControlApp.swift in Sources */,
 				A10000000000000000000007 /* MenuBarIcon.swift in Sources */,
+				7190000000000000000000A2 /* TipMenu.swift in Sources */,
 				A10000000000000000000003 /* HAL.swift in Sources */,
 				A10000000000000000000004 /* AudioModel.swift in Sources */,
 				A10000000000000000000005 /* LevelMeter.swift in Sources */,
