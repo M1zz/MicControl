@@ -46,7 +46,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "소리가 찢어졌어요. 게인을 낮춰 주세요"
+            "value": "소리가 깨졌어요. 게인을 낮춰 주세요"
           }
         }
       }
@@ -66,7 +66,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "직접 모니터"
+            "value": "다이렉트 모니터링"
           }
         }
       }
